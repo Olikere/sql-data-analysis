@@ -24,7 +24,7 @@ O modelo está em [`templates/case-template.md`](templates/case-template.md).
 |---------|-----------|-------|--------|
 | [01 - SQL Quick Start](01-sql-quick-start/) | Exercícios do *Data Analysis Checklist* de cada módulo do livro | Chinook (SQLite) | Concluído |
 | [02 - Dívida internacional](02-world-bank-international-debt/) | Projeto do *DataCamp* com dados do World Bank | International debt (DataCamp) | Concluído |
-| [03 - Transporte de Londres](03-datacamp-london-transport/) | Projeto guiado do DataCamp com dados da TfL | TFL.JOURNEYS (Snowflake) | Concluído |
+| [03 - Transporte de Londres](03-transporte-de-londres/) | Projeto guiado do DataCamp com dados da TfL | TFL.JOURNEYS (Snowflake) | Concluído |
 
 ## Habilidades praticadas
 
